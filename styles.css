@@ -1,0 +1,75 @@
+/* ESTILOS BASICOS */
+body{
+    font-family: Arial, sans-serif;
+}
+
+
+/* HEADER */
+
+.header-principal {
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+/* HERO */
+.hero-section{
+    background: linear-gradient(rgba(168, 52, 52, 0.6), rgba(161, 85, 85, 0.6)), url('limpieza.jpg');
+    background-size: cover;
+    color: white;
+    padding: 120px 0;
+}
+
+/* SECCION INTRO */
+.seccion-intro{
+    padding: 40px 0;
+    
+}
+
+/* SECCION SERVICIOS */
+.seccion-servicios{
+    padding: 70px 0;
+    
+}
+
+/* CARD CON ESTILOS */
+.card-estilo{
+    transition: transform 0.3s;     
+}
+
+.col-md-4{
+    display: flex;
+}
+
+/* HOVER */
+.card-estilo:hover{
+    transform: scale(1.05);
+}
+
+.tarjetas-servicios {
+    display: flex;
+    justify-content: space-around;
+}
+
+/* FORMULARIO */
+.seccion-contacto{
+    padding: 40px 0;
+}
+
+/* FOOTER */
+.footer{
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width:768px){
+    .titulo-principal{
+        font-size: 2rem;
+    }
+}
+
+
+
+
+/***** Section *****/  /***** End Section *****/
